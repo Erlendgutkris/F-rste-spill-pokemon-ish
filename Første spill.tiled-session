@@ -1,0 +1,44 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "Første spill pokemon ish/Første spill.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "Første spill pokemon ish/Første spill.tmx": {
+            "scale": 1.0702,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 317.69762661184825,
+                "y": 227.9947673332087
+            }
+        },
+        "Pokemon style game 1.tsx": {
+            "scaleInDock": 3.1296,
+            "scaleInEditor": 1
+        }
+    },
+    "last.imagePath": "/Users/erlendguttulsrudkristiansen/Downloads",
+    "map.height": 40,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 12,
+    "map.tileWidth": 12,
+    "map.width": 70,
+    "openFiles": [
+        "Pokemon style game 1.tsx",
+        "Første spill pokemon ish/Første spill.tmx"
+    ],
+    "project": "Første spill.tiled-project",
+    "recentFiles": [
+        "Pokemon style game 1.tsx",
+        "Første spill pokemon ish/Første spill.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 12,
+        "width": 12
+    }
+}
